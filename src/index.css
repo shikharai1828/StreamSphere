@@ -1,0 +1,95 @@
+.box {
+    
+    display: flex;
+    justify-content: space-evenly ;
+    text-align: center;
+    
+
+
+}
+.box1{padding-bottom: 10px;
+    background-color: rgb(207, 248, 248);
+    border: 1px solid black;
+    
+   
+
+
+}
+.flex-box {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    flex-wrap: wrap;
+    
+}
+.card-box {
+    width: fit-content;
+    text-align: center;
+    box-shadow: 1px 1px 10px #ccc;
+    padding: 15px;
+    margin-bottom: 50px;
+}
+.card-box img {
+    height: 300px;
+    width: 250px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+button {
+    padding: 5px 20px;
+    border-radius: 4px;
+    border: 0;
+    background-color:  #348cff;
+    color: #fff;
+    font-size: 16px;
+}
+.head {
+    font-size: 56px;
+    text-align: center;
+    background:  #348cff;
+    color: #fff;
+    margin: 0;
+    margin-bottom: 60px;
+    padding: 20px;
+}
+.filter-dropdown {
+    background-color: #348cff;
+    color: #fff;
+    font-size: 18px ;
+  
+}
+body.light-theme {
+  background-color: white;
+  color: black;
+}
+
+body.dark-theme {
+  background-color: black;
+  color: white;
+}
+.navbar{
+    
+    background-color: #19191a ;
+    
+    height: 80px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    
+    
+
+}
+.navbar .nav-link,
+.navbar .nav-link.active {
+  color: white !important;
+}
+.navbar.container{
+    margin-bottom: 0px;
+}
+.navbar.container.navbar-brand{
+    width:96px;
+    display: flex;
+    
+
+}
+.bgimg img{width: 100%;
+    
+}

@@ -1,0 +1,39 @@
+.home-section {
+  background-image: url('https://m.media-amazon.com/images/G/31/AmazonVideo/2019/MLP.jpg'); 
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+  color: white;
+}
+
+.overlay-content {
+  position: absolute;
+  top: 30%;
+  left: 10%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.overlay-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.overlay-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+    
+
+
+  background: #000;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  font-size:100px ;
+}

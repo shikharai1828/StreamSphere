@@ -1,0 +1,92 @@
+.pricing-page {
+  text-align: center;
+  padding: 50px 20px;
+  min-height: 100vh;
+  background-image: linear-gradient(
+    to right top,
+    #105ef0,
+    #274dbf,
+    #2b3d91,
+    #282d65,
+    #1f1f3d,
+    #20203d,
+    #20203d,
+    #21213d,
+    #2a3065,
+    #2f4191,
+    #2a53bf,
+    #0c66f0
+  );
+  background-size: cover;
+  color: #fff;
+}
+
+.pricing-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.pricing-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 40px;
+}
+
+.pricing-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.pricing-card {
+  background: rgba(0, 0, 0, 0.4); /* Transparent dark background */
+  backdrop-filter: blur(10px); /* Glassmorphism effect */
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  transition: transform 0.3s, background 0.3s;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.pricing-card:hover {
+  transform: scale(1.05);
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.highlight {
+  border: 2px solid #dde2fa;
+}
+
+.price {
+  font-size: 1.5rem;
+  color: #5874f1;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+
+.pricing-btn {
+  background: #5874f1;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.pricing-btn:hover {
+  background: #103fda;
+}

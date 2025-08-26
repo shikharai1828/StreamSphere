@@ -1,0 +1,38 @@
+.container-about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: linear-gradient(to right top, #105ef0, #274dbf, #2b3d91, #282d65, #1f1f3d, #20203d, #20203d, #21213d, #2a3065, #2f4191, #2a53bf, #0c66f0);
+}
+.details{
+    background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.details h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #111111;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  font-size: 30px;
+  color: #08094b;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #007bff; /* Blue hover */
+  transform: scale(1.1);
+}
